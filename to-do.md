@@ -1,0 +1,4 @@
+- En la columnaContact corregir la categoría unknow
+- En la columna de dia convertir. a dummis entre quincenas 
+- Convertir mes en columnas dummies. Definir las fechas en que se haran los posibles créditos
+- Convertir pdays en dummies
